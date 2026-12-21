@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: a48d12e9887a9574e94364ba67632975
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1378014013226407010
+    second: Futuristic Blue Neon Game Button_0
+  - first:
+      213: 5853624990953980877
+    second: Futuristic Blue Neon Game Button_1
+  - first:
+      213: 7071565007097493998
+    second: Futuristic Blue Neon Game Button_2
+  - first:
+      213: 8894567485898898837
+    second: Futuristic Blue Neon Game Button_3
+  - first:
+      213: -2185844959968579551
+    second: Futuristic Blue Neon Game Button_4
+  - first:
+      213: 2907509451714470357
+    second: Futuristic Blue Neon Game Button_5
+  - first:
+      213: -6632286115167024992
+    second: Futuristic Blue Neon Game Button_6
+  - first:
+      213: -5828698446943330354
+    second: Futuristic Blue Neon Game Button_7
+  - first:
+      213: -1042996238739542831
+    second: Futuristic Blue Neon Game Button_8
+  - first:
+      213: -2426346429787213577
+    second: Futuristic Blue Neon Game Button_9
+  - first:
+      213: 957521727802775117
+    second: Futuristic Blue Neon Game Button_10
+  - first:
+      213: 7113983204246371029
+    second: Futuristic Blue Neon Game Button_11
+  - first:
+      213: -6524546501566269020
+    second: Futuristic Blue Neon Game Button_12
+  - first:
+      213: 964550578202112137
+    second: Futuristic Blue Neon Game Button_13
+  - first:
+      213: -2245500240432200785
+    second: Futuristic Blue Neon Game Button_14
+  - first:
+      213: 8579742450966094970
+    second: Futuristic Blue Neon Game Button_15
+  - first:
+      213: 8941231145773852459
+    second: Futuristic Blue Neon Game Button_16
+  - first:
+      213: -8895751132402012042
+    second: Futuristic Blue Neon Game Button_17
+  - first:
+      213: -651208844462125265
+    second: Futuristic Blue Neon Game Button_18
+  - first:
+      213: -4316246041599064874
+    second: Futuristic Blue Neon Game Button_19
+  - first:
+      213: -329608323720794989
+    second: Futuristic Blue Neon Game Button_20
+  - first:
+      213: 2070614518433357589
+    second: Futuristic Blue Neon Game Button_21
+  - first:
+      213: -1792174304397010235
+    second: Futuristic Blue Neon Game Button_22
+  - first:
+      213: -1794455326758753565
+    second: Futuristic Blue Neon Game Button_23
+  - first:
+      213: 3915742590078572025
+    second: Futuristic Blue Neon Game Button_24
+  - first:
+      213: -2310266164343918606
+    second: Futuristic Blue Neon Game Button_25
+  - first:
+      213: 4786262775962105391
+    second: Futuristic Blue Neon Game Button_26
+  - first:
+      213: 8469293749310988805
+    second: Futuristic Blue Neon Game Button_27
+  - first:
+      213: 3362298662296754826
+    second: Futuristic Blue Neon Game Button_28
+  - first:
+      213: 5253377978480131684
+    second: Futuristic Blue Neon Game Button_29
+  - first:
+      213: -4461654394464853942
+    second: Futuristic Blue Neon Game Button_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 1747
+        height: 850
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b21265e8f40ece0800000000000000
+      internalID: -1378014013226407010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_1
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 834
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3492a5ae04c3150800000000000000
+      internalID: 5853624990953980877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_2
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 811
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9f02e38ee332260800000000000000
+      internalID: 7071565007097493998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_3
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 806
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d3eb3c00adf6b70800000000000000
+      internalID: 8894567485898898837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_4
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 807
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120befa07915aa1e0800000000000000
+      internalID: -2185844959968579551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_5
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 785
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d12882117c895820800000000000000
+      internalID: 2907509451714470357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_6
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 743
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8c6b8eae265f3a0800000000000000
+      internalID: -6632286115167024992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_7
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 733
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf521fe4ad4c1fa0800000000000000
+      internalID: -5828698446943330354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_8
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 717
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc6cd762788681f0800000000000000
+      internalID: -1042996238739542831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_9
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 712
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0fe7607c2e35ed0800000000000000
+      internalID: -2426346429787213577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_10
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 715
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46176230fcc94d00800000000000000
+      internalID: 957521727802775117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_11
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 701
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da33336802f9b260800000000000000
+      internalID: 7113983204246371029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_12
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 695
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9ff9d76872475a0800000000000000
+      internalID: -6524546501566269020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_13
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 684
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98072a5f3a5c26d00800000000000000
+      internalID: 964550578202112137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_14
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 684
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa30cf1bd6166d0e0800000000000000
+      internalID: -2245500240432200785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 596
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a746c2e3d4e511770800000000000000
+      internalID: 8579742450966094970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27628aba52a51c70800000000000000
+      internalID: 8941231145773852459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 453
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67036ee0a71fb8480800000000000000
+      internalID: -8895751132402012042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 413
+        width: 51
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f0e37910176f6f0800000000000000
+      internalID: -651208844462125265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_19
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 438
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d44d47f71d9914c0800000000000000
+      internalID: -4316246041599064874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_20
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 427
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c2c95d9fefc6bf0800000000000000
+      internalID: -329608323720794989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 425
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f9cf51fec4cbc10800000000000000
+      internalID: 2070614518433357589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 394
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca55da27fae027e0800000000000000
+      internalID: -1792174304397010235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_23
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eaac334360d817e0800000000000000
+      internalID: -1794455326758753565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_24
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 150
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f55081a323875630800000000000000
+      internalID: 3915742590078572025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_25
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 120
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff2da1f92940ffd0800000000000000
+      internalID: -2310266164343918606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_26
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 128
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2675e2d2a83c6240800000000000000
+      internalID: 4786262775962105391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_27
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5022e12fac9f88570800000000000000
+      internalID: 8469293749310988805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_28
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 124
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a18f2b1d849ae20800000000000000
+      internalID: 3362298662296754826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_29
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 110
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46efa26107fb7e840800000000000000
+      internalID: 5253377978480131684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Futuristic Blue Neon Game Button_30
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 96
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40ac5397f40512c0800000000000000
+      internalID: -4461654394464853942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Futuristic Blue Neon Game Button_0: -1378014013226407010
+      Futuristic Blue Neon Game Button_1: 5853624990953980877
+      Futuristic Blue Neon Game Button_10: 957521727802775117
+      Futuristic Blue Neon Game Button_11: 7113983204246371029
+      Futuristic Blue Neon Game Button_12: -6524546501566269020
+      Futuristic Blue Neon Game Button_13: 964550578202112137
+      Futuristic Blue Neon Game Button_14: -2245500240432200785
+      Futuristic Blue Neon Game Button_15: 8579742450966094970
+      Futuristic Blue Neon Game Button_16: 8941231145773852459
+      Futuristic Blue Neon Game Button_17: -8895751132402012042
+      Futuristic Blue Neon Game Button_18: -651208844462125265
+      Futuristic Blue Neon Game Button_19: -4316246041599064874
+      Futuristic Blue Neon Game Button_2: 7071565007097493998
+      Futuristic Blue Neon Game Button_20: -329608323720794989
+      Futuristic Blue Neon Game Button_21: 2070614518433357589
+      Futuristic Blue Neon Game Button_22: -1792174304397010235
+      Futuristic Blue Neon Game Button_23: -1794455326758753565
+      Futuristic Blue Neon Game Button_24: 3915742590078572025
+      Futuristic Blue Neon Game Button_25: -2310266164343918606
+      Futuristic Blue Neon Game Button_26: 4786262775962105391
+      Futuristic Blue Neon Game Button_27: 8469293749310988805
+      Futuristic Blue Neon Game Button_28: 3362298662296754826
+      Futuristic Blue Neon Game Button_29: 5253377978480131684
+      Futuristic Blue Neon Game Button_3: 8894567485898898837
+      Futuristic Blue Neon Game Button_30: -4461654394464853942
+      Futuristic Blue Neon Game Button_4: -2185844959968579551
+      Futuristic Blue Neon Game Button_5: 2907509451714470357
+      Futuristic Blue Neon Game Button_6: -6632286115167024992
+      Futuristic Blue Neon Game Button_7: -5828698446943330354
+      Futuristic Blue Neon Game Button_8: -1042996238739542831
+      Futuristic Blue Neon Game Button_9: -2426346429787213577
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
