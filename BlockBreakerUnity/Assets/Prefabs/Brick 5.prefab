@@ -72,6 +72,10 @@ PrefabInstance:
       propertyPath: scoreValue
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 9014527351592602684, guid: 16ca49f1774306544aa65fafd94b86ea, type: 3}
+      propertyPath: difficultyConfig
+      value: 
+      objectReference: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

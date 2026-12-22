@@ -151,7 +151,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 30

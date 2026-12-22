@@ -32,6 +32,10 @@ PrefabInstance:
       propertyPath: moveSpeed
       value: 0.09
       objectReference: {fileID: 0}
+    - target: {fileID: 3025467779885477547, guid: 6c9099f3d6a24c14bb40ee022ce6c9d2, type: 3}
+      propertyPath: difficultyConfig
+      value: 
+      objectReference: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
     - target: {fileID: 3360454060911737873, guid: 6c9099f3d6a24c14bb40ee022ce6c9d2, type: 3}
       propertyPath: m_IsActive
       value: 0

@@ -3,35 +3,56 @@ using UnityEngine;
 
 public class BrickHealth : MonoBehaviour
 {
-    [Header("Pengaturan HP")]
-    [SerializeField] private int initVal = 2;
-    [SerializeField] private int currentWave = 0;
+    [Header("Difficulty Config")]
+    [SerializeField] private DifficultyConfig difficultyConfig;
 
     [Header("HP Saat Ini")]
     [SerializeField] private int currentHP;
 
-    [Header("Pengaturan Score")]
-    [SerializeField] private int scoreValue = 10;
-
     private void Start()
     {
-        HitungHP();
-    }
+        if (difficultyConfig == null)
+        {
+            Debug.LogError(
+                "DifficultyConfig kosong pada objek: " +
+                gameObject.name,
+                gameObject
+            );
 
-    private void HitungHP()
-    {
-        float hasilHP = initVal * (1 + 0.15f * currentWave);
+            return;
+        }
 
-        currentHP = Mathf.Abs(Mathf.RoundToInt(hasilHP));
+        int wave = 1;
 
-        Debug.Log("HP Brick: " + currentHP);
+        if (WaveManager.Instance != null)
+        {
+            wave = Mathf.Max(
+                0,
+                WaveManager.Instance.CurrentWave
+            );
+        }
+
+        // Mengambil hasil perhitungan dari DifficultyConfig
+        currentHP = difficultyConfig.HitungHP(wave);
+
+        Debug.Log(
+            "Brick: " + gameObject.name +
+            " | Wave: " + wave +
+            " | HP: " + currentHP
+        );
     }
 
     public void TakeDamage(int damage)
     {
+        if (damage <= 0)
+            return;
+
         currentHP -= damage;
 
-        Debug.Log("HP Brick tersisa: " + currentHP);
+        Debug.Log(
+            "Brick: " + gameObject.name +
+            " | HP tersisa: " + currentHP
+        );
 
         if (currentHP <= 0)
         {
@@ -41,13 +62,7 @@ public class BrickHealth : MonoBehaviour
 
     private void HancurkanBrick()
     {
-        Debug.Log("Brick hancur!");
-
-        if (ScoreManager.Instance != null)
-        {
-            ScoreManager.Instance.AddScore(scoreValue);
-        }
-
+        Debug.Log("Brick hancur: " + gameObject.name);
         Destroy(gameObject);
     }
 

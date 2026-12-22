@@ -59,7 +59,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0ab1d3fcd1e82d4ca2b6fd44a051468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LayoutMover
-  moveSpeed: 0.09
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   delayGerak: 0.2
   gameOverY: -4
 --- !u!1001 &306772042166934744

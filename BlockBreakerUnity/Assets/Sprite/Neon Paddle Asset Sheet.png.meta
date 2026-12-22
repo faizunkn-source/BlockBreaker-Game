@@ -116,9 +116,9 @@ TextureImporter:
       name: Neon Paddle Asset Sheet_0
       rect:
         serializedVersion: 2
-        x: 707
+        x: 726
         y: 118
-        width: 362
+        width: 316
         height: 105
       alignment: 9
       pivot: {x: 0.5, y: 0.4890606}

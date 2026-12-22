@@ -151,10 +151,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &722293601978847577
 GameObject:
   m_ObjectHideFlags: 0
@@ -306,10 +304,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &1593024274223613350
 GameObject:
   m_ObjectHideFlags: 0
@@ -461,10 +457,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &1790327412943144462
 GameObject:
   m_ObjectHideFlags: 0
@@ -616,10 +610,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &1986716940318665872
 GameObject:
   m_ObjectHideFlags: 0
@@ -689,7 +681,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0ab1d3fcd1e82d4ca2b6fd44a051468, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LayoutMover
-  moveSpeed: 0.09
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
+  delayGerak: 0.2
   gameOverY: -4
 --- !u!1 &2646706280049112725
 GameObject:
@@ -842,10 +835,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &3560408608374602920
 GameObject:
   m_ObjectHideFlags: 0
@@ -997,10 +988,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &3686740505064091516
 GameObject:
   m_ObjectHideFlags: 0
@@ -1152,10 +1141,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &3725684226126065265
 GameObject:
   m_ObjectHideFlags: 0
@@ -1307,10 +1294,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &3739400584137547818
 GameObject:
   m_ObjectHideFlags: 0
@@ -1462,10 +1447,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &3809544521308244089
 GameObject:
   m_ObjectHideFlags: 0
@@ -1617,10 +1600,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &4122023060253108358
 GameObject:
   m_ObjectHideFlags: 0
@@ -1772,10 +1753,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &5501873988088375603
 GameObject:
   m_ObjectHideFlags: 0
@@ -1927,10 +1906,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &5608432522113235968
 GameObject:
   m_ObjectHideFlags: 0
@@ -2082,10 +2059,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &5902580039772959403
 GameObject:
   m_ObjectHideFlags: 0
@@ -2237,10 +2212,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &6675192216621520867
 GameObject:
   m_ObjectHideFlags: 0
@@ -2392,10 +2365,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &6901707388665738659
 GameObject:
   m_ObjectHideFlags: 0
@@ -2547,10 +2518,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &6994969181100834322
 GameObject:
   m_ObjectHideFlags: 0
@@ -2702,10 +2671,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &7251660742824630347
 GameObject:
   m_ObjectHideFlags: 0
@@ -2857,10 +2824,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &7502497676952743141
 GameObject:
   m_ObjectHideFlags: 0
@@ -3012,10 +2977,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &8029741479242158518
 GameObject:
   m_ObjectHideFlags: 0
@@ -3167,10 +3130,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &8345995811948268243
 GameObject:
   m_ObjectHideFlags: 0
@@ -3322,10 +3283,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &8370016521041015250
 GameObject:
   m_ObjectHideFlags: 0
@@ -3477,10 +3436,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &8421229599947088553
 GameObject:
   m_ObjectHideFlags: 0
@@ -3632,10 +3589,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &8680502914235182663
 GameObject:
   m_ObjectHideFlags: 0
@@ -3787,10 +3742,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
 --- !u!1 &9143026410101241531
 GameObject:
   m_ObjectHideFlags: 0
@@ -3942,7 +3895,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abf9c3946a564264392a78b3d27d61e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
-  initVal: 2
-  currentWave: 0
+  difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
-  scoreValue: 10
