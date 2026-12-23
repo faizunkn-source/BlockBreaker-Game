@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12400ff9ab0cca94a9bd7245e50079e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LifeManager
-  maxLives: 5
+  maxLives: 10
   currentLives: 0
   livesText: {fileID: 1703393649}
   gameOverPanel: {fileID: 974172648}
@@ -780,7 +780,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &562634077
 SpriteRenderer:
   serializedVersion: 2
@@ -849,8 +849,8 @@ Transform:
   m_GameObject: {fileID: 562634076}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -0.0049, y: -0.01, z: 0}
+  m_LocalScale: {x: 0.6025413, y: 0.59758425, z: 0.6817714}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -2361,7 +2361,7 @@ Transform:
   m_GameObject: {fileID: 1903388714}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.76, y: 0, z: 0}
+  m_LocalPosition: {x: 2.58, y: 0, z: 0}
   m_LocalScale: {x: 0.099999994, y: 10, z: 10}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -2517,7 +2517,7 @@ Transform:
   m_GameObject: {fileID: 2066382655}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.76, y: 0, z: 0}
+  m_LocalPosition: {x: -2.61, y: 0, z: 0}
   m_LocalScale: {x: 0.099999994, y: 10, z: 10}
   m_ConstrainProportionsScale: 1
   m_Children: []
