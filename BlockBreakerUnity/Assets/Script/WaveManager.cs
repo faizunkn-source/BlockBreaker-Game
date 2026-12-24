@@ -50,4 +50,10 @@ public class WaveManager : MonoBehaviour
             waveText.text = "Wave: " + currentWave;
         }
     }
+    public void CompleteWave()
+    {
+        Debug.Log("Wave selesai! Memilih upgrade...");
+
+        UpgradeUI.Instance.ShowUpgradePanel();
+    }
 }

@@ -4,6 +4,8 @@ using TMPro;
 
 public class LifeManager : MonoBehaviour
 {
+    public static LifeManager Instance;
+
     [Header("Pengaturan Nyawa")]
     [SerializeField] private int maxLives = 3;
     [SerializeField] private int currentLives;
@@ -12,18 +14,26 @@ public class LifeManager : MonoBehaviour
     [SerializeField] private TMP_Text livesText;
     [SerializeField] private GameObject gameOverPanel;
 
+    public int CurrentLives => currentLives;
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
     private void Start()
     {
         currentLives = maxLives;
 
-        gameOverPanel.SetActive(false);
+        if (gameOverPanel != null)
+            gameOverPanel.SetActive(false);
 
         UpdateLivesUI();
     }
 
     public void LoseLife()
     {
-        currentLives--;
+        currentLives = Mathf.Max(0, currentLives - 1);
 
         Debug.Log("Nyawa tersisa: " + currentLives);
 
@@ -33,6 +43,19 @@ public class LifeManager : MonoBehaviour
         {
             GameOver();
         }
+    }
+
+    // Menambahkan nyawa dari upgrade
+    public void AddLives(int amount)
+    {
+        if (amount <= 0) return;
+
+        currentLives += amount;
+
+        Debug.Log("Extra Life: +" + amount);
+        Debug.Log("Total nyawa: " + currentLives);
+
+        UpdateLivesUI();
     }
 
     private void UpdateLivesUI()
@@ -47,7 +70,8 @@ public class LifeManager : MonoBehaviour
     {
         Debug.Log("GAME OVER!");
 
-        gameOverPanel.SetActive(true);
+        if (gameOverPanel != null)
+            gameOverPanel.SetActive(true);
 
         Time.timeScale = 0f;
     }

@@ -11,6 +11,7 @@ public class LayoutSpawner : MonoBehaviour
 
     private float offsetAtasLayout;
     private bool sudahAdaAcuan = false;
+    private bool waveSelesai = false;
 
     private void Start()
     {
@@ -19,26 +20,54 @@ public class LayoutSpawner : MonoBehaviour
 
     private void Update()
     {
-        if (lastSpawned == null)
+        if (lastSpawned == null || waveSelesai)
             return;
 
         BrickHealth[] bricks =
             lastSpawned.GetComponentsInChildren<BrickHealth>();
 
-        // Tunggu sampai semua Brick hancur
+        // Semua brick sudah hancur
         if (bricks.Length == 0)
+        {
+            waveSelesai = true;
+
+            Debug.Log("Semua brick hancur! Wave selesai.");
+
+            // Tampilkan panel upgrade
+            if (WaveManager.Instance != null)
+            {
+                WaveManager.Instance.CompleteWave();
+            }
+            else
+            {
+                Debug.LogError("WaveManager tidak ditemukan!");
+            }
+        }
+    }
+
+    public void LanjutWave()
+    {
+        if (!waveSelesai)
+            return;
+
+        if (lastSpawned != null)
         {
             Destroy(lastSpawned);
             lastSpawned = null;
-
-            SpawnLayout();
         }
+
+        waveSelesai = false;
+
+        SpawnLayout();
     }
 
     private void SpawnLayout()
     {
         if (layouts == null || layouts.Length == 0)
+        {
+            Debug.LogError("Daftar Layout kosong!");
             return;
+        }
 
         GameObject prefab = layouts[layoutIndex];
 
@@ -64,7 +93,6 @@ public class LayoutSpawner : MonoBehaviour
             }
         }
 
-        // Samakan posisi atas semua layout
         if (posisiAtas != float.MinValue)
         {
             if (!sudahAdaAcuan)

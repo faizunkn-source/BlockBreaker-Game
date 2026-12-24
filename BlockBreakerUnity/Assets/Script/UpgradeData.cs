@@ -18,3 +18,10 @@ public class UpgradeData : ScriptableObject
     [Header("Pengaturan Level")]
     public int levelMaks = 10;
 }
+    public enum UpgradeEffect
+    {
+        None,
+        ExtraLife,
+        BallDamage,
+        BallSpeed
+    }
