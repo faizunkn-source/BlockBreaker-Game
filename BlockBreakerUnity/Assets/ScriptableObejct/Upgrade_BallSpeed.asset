@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 426830a7510e38640bb29b14dbd3df30, type: 3}
   m_Name: Upgrade_BallSpeed
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
-  namaUpgrade: 
+  namaUpgrade: Ball Speed
   ikon: {fileID: 0}
-  deskripsi: 
+  deskripsi: Meningkatkan kecepatan bola
   levelMaks: 10

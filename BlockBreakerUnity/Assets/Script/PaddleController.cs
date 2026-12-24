@@ -4,39 +4,56 @@ using UnityEngine.InputSystem;
 
 public class PaddleController : MonoBehaviour
 {
-    [SerializeField] private float speed = 5f;
-    private float minX = -2.16f;
-    private float maxX = 2.16f;
+    [Header("Pengaturan Paddle")]
+    [SerializeField] private float moveSpeed = 8f;
 
-    private Rigidbody2D squareRigidbody;
-    private Vector2 inputVector;
+    [Header("Batas Arena")]
+    [SerializeField] private float batasKiri = -3.5f;
+    [SerializeField] private float batasKanan = 3.5f;
+
+    private Rigidbody2D rb;
+    private Collider2D paddleCollider;
+
+    private float movement;
 
     private void Awake()
     {
-        squareRigidbody = GetComponent<Rigidbody2D>();
+        rb = GetComponent<Rigidbody2D>();
+        paddleCollider = GetComponent<Collider2D>();
     }
 
-    public void OnMovement(InputAction.CallbackContext context)
+    private void Update()
     {
-        if (context.performed)
+        movement = 0f;
+
+        if (Keyboard.current != null)
         {
-            inputVector = context.ReadValue<Vector2>();
-        }
-        else if (context.canceled)
-        {
-            inputVector = Vector2.zero;
+            if (Keyboard.current.aKey.isPressed ||
+                Keyboard.current.leftArrowKey.isPressed)
+            {
+                movement = -1f;
+            }
+
+            if (Keyboard.current.dKey.isPressed ||
+                Keyboard.current.rightArrowKey.isPressed)
+            {
+                movement = 1f;
+            }
         }
     }
 
     private void FixedUpdate()
     {
-         Vector2 movement = new Vector2(inputVector.x, 0);
+        float halfWidth = paddleCollider.bounds.extents.x;
 
-         Vector2 newPosition = squareRigidbody.position +
-         movement * speed * Time.fixedDeltaTime;
+        float minX = batasKiri + halfWidth;
+        float maxX = batasKanan - halfWidth;
 
-         newPosition.x = Mathf.Clamp(newPosition.x, minX, maxX);
+        float targetX = rb.position.x +
+                        movement * moveSpeed * Time.fixedDeltaTime;
 
-         squareRigidbody.MovePosition(newPosition);
+        targetX = Mathf.Clamp(targetX, minX, maxX);
+
+        rb.MovePosition(new Vector2(targetX, rb.position.y));
     }
 }

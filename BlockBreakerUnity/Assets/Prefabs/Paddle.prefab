@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 5758443485785439454, guid: 5d08c4215536dc44787a44f516b793d9, type: 3}
+  m_Sprite: {fileID: 5682402577903417585, guid: 7a2da977390fcdd499e7d3b507a98eeb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -159,8 +159,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.4890606}
-    oldSize: {x: 3.62, y: 1.05}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 14.15, y: 2.09}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -226,4 +226,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0d71e260b67a264d8603c46a3cb70dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PaddleController
-  speed: 5
+  moveSpeed: 8
+  batasKiri: -3.5
+  batasKanan: 3.5
