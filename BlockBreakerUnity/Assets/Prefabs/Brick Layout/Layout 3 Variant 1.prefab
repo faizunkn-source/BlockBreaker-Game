@@ -28,8 +28,8 @@ Transform:
   m_GameObject: {fileID: 135821216433440850}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.14971, y: 0.24000001, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 4.08, y: 0.24000001, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 0.7892848, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.74509805, b: 0.09748411, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -153,6 +153,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &234150341087992459
 GameObject:
   m_ObjectHideFlags: 0
@@ -181,8 +182,8 @@ Transform:
   m_GameObject: {fileID: 234150341087992459}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.01, y: 0.6855602, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 1.21, y: 0.6855602, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -237,7 +238,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.003921509, a: 1}
+  m_Color: {r: 0.5882353, g: 0, b: 0.003921509, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -306,6 +307,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &470901261120712282
 GameObject:
   m_ObjectHideFlags: 0
@@ -335,7 +337,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 1.01, y: 0.24000001, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -459,6 +461,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &820390289178218149
 GameObject:
   m_ObjectHideFlags: 0
@@ -488,7 +491,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 3.09971, y: -0.68000007, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -612,6 +615,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &1651765445828563126
 GameObject:
   m_ObjectHideFlags: 0
@@ -641,7 +645,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 3.09971, y: -0.22000003, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -696,7 +700,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0.06514931, b: 1, a: 1}
+  m_Color: {r: 0, g: 0.06514931, b: 0.3882353, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -765,6 +769,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &2615832300819276677
 GameObject:
   m_ObjectHideFlags: 0
@@ -794,7 +799,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 1.01, y: -0.68000007, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -918,6 +923,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &3009809978955319987
 GameObject:
   m_ObjectHideFlags: 0
@@ -1013,8 +1019,8 @@ Transform:
   m_GameObject: {fileID: 3066467521359110189}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.07, y: 0.24000001, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 2.16, y: 0.24000001, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -1069,7 +1075,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 0.7892848, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.74509805, b: 0.09748411, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1138,6 +1144,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &3670613620357490059
 GameObject:
   m_ObjectHideFlags: 0
@@ -1167,7 +1174,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 2.07, y: 0.6855602, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -1291,6 +1298,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &4057981347527112570
 GameObject:
   m_ObjectHideFlags: 0
@@ -1319,8 +1327,8 @@ Transform:
   m_GameObject: {fileID: 4057981347527112570}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.1497097, y: -0.68000007, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 4.08, y: -0.68000007, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -1375,7 +1383,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.04320717, g: 1, b: 0, a: 1}
+  m_Color: {r: 0.42745098, g: 0.60784316, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1444,6 +1452,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &5079645935348471793
 GameObject:
   m_ObjectHideFlags: 0
@@ -1473,7 +1482,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 4.1497097, y: 0.6855602, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -1597,6 +1606,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &5341715377636509796
 GameObject:
   m_ObjectHideFlags: 0
@@ -1626,7 +1636,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 5.18971, y: 0.24000001, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -1750,6 +1760,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &5527126932898336920
 GameObject:
   m_ObjectHideFlags: 0
@@ -1778,8 +1789,8 @@ Transform:
   m_GameObject: {fileID: 5527126932898336920}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.18971, y: -0.22000003, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 4.99, y: -0.22000003, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -1834,7 +1845,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0.06514931, b: 1, a: 1}
+  m_Color: {r: 0, g: 0.06514931, b: 0.3882353, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1903,6 +1914,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &6000445987916535857
 GameObject:
   m_ObjectHideFlags: 0
@@ -1931,8 +1943,8 @@ Transform:
   m_GameObject: {fileID: 6000445987916535857}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.07, y: -0.68000007, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 2.16, y: -0.68000007, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -1987,7 +1999,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.04320717, g: 1, b: 0, a: 1}
+  m_Color: {r: 0.42745098, g: 0.60784316, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2056,6 +2068,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &6266145058086076008
 GameObject:
   m_ObjectHideFlags: 0
@@ -2085,7 +2098,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 4.14971, y: -0.22000003, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -2209,6 +2222,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &6505726044879260358
 GameObject:
   m_ObjectHideFlags: 0
@@ -2238,7 +2252,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 2.07, y: -0.22000003, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -2362,6 +2376,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &6717573946097399701
 GameObject:
   m_ObjectHideFlags: 0
@@ -2391,7 +2406,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 5.1897097, y: -0.68000007, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -2515,6 +2530,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &7186882956844422280
 GameObject:
   m_ObjectHideFlags: 0
@@ -2543,8 +2559,8 @@ Transform:
   m_GameObject: {fileID: 7186882956844422280}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.1897097, y: 0.6855602, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 4.99, y: 0.6855602, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -2599,7 +2615,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.003921509, a: 1}
+  m_Color: {r: 0.5882353, g: 0, b: 0.003921509, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2668,6 +2684,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &7895101452012688256
 GameObject:
   m_ObjectHideFlags: 0
@@ -2697,7 +2714,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 3.09971, y: 0.24000001, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -2821,6 +2838,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &7995518029285994944
 GameObject:
   m_ObjectHideFlags: 0
@@ -2849,8 +2867,8 @@ Transform:
   m_GameObject: {fileID: 7995518029285994944}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.01, y: -0.22000003, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalPosition: {x: 1.21, y: -0.22000003, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -2905,7 +2923,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0.06514931, b: 1, a: 1}
+  m_Color: {r: 0, g: 0.06514931, b: 0.3882353, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2974,6 +2992,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
 --- !u!1 &9082730758569135888
 GameObject:
   m_ObjectHideFlags: 0
@@ -3003,7 +3022,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 3.09971, y: 0.6855602, z: 0}
-  m_LocalScale: {x: 0.95, y: 0.35, z: 0}
+  m_LocalScale: {x: 0.83, y: 0.35, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1904099258168320749}
@@ -3058,7 +3077,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.003921509, a: 1}
+  m_Color: {r: 0.5882353, g: 0, b: 0.003921509, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -3127,3 +3146,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10

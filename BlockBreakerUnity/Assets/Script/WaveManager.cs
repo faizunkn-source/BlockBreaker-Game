@@ -47,7 +47,7 @@ public class WaveManager : MonoBehaviour
     {
         if (waveText != null)
         {
-            waveText.text = "Wave: " + currentWave;
+            waveText.text = "Wave:" + currentWave;
         }
     }
     public void CompleteWave()

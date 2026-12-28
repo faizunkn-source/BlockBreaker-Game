@@ -9,57 +9,99 @@ public class UpgradeManager : MonoBehaviour
     [Header("Daftar Upgrade")]
     public List<UpgradeData> semuaUpgrade;
 
-    // Menyimpan level masing-masing upgrade
     private Dictionary<UpgradeData, int> levelUpgrade =
         new Dictionary<UpgradeData, int>();
 
     private void Awake()
     {
         Instance = this;
-
         ResetUpgrade();
     }
 
-    // Mengatur semua level menjadi 0
     public void ResetUpgrade()
     {
         levelUpgrade.Clear();
 
         foreach (UpgradeData upgrade in semuaUpgrade)
         {
-            if (upgrade != null && !levelUpgrade.ContainsKey(upgrade))
+            if (upgrade != null &&
+                !levelUpgrade.ContainsKey(upgrade))
             {
                 levelUpgrade.Add(upgrade, 0);
             }
         }
     }
 
-    // Mengambil level upgrade
     public int GetLevel(UpgradeData upgrade)
     {
         if (levelUpgrade.ContainsKey(upgrade))
-        {
             return levelUpgrade[upgrade];
-        }
 
         return 0;
     }
 
-    // Menaikkan level upgrade
     public void UpgradeLevel(UpgradeData upgrade)
     {
         if (!levelUpgrade.ContainsKey(upgrade))
             return;
 
-        int level = levelUpgrade[upgrade];
+        int levelLama = levelUpgrade[upgrade];
 
-        if (level < upgrade.levelMaks)
-        {
-            levelUpgrade[upgrade]++;
-        }
+        if (levelLama >= upgrade.levelMaks)
+            return;
+
+        // Naikkan level
+        levelUpgrade[upgrade]++;
+
+        int levelBaru = levelUpgrade[upgrade];
+
+        // Jalankan efek upgrade
+        
+    switch (upgrade.efekUpgrade)
+    {
+        case UpgradeEffect.ExtraLife:
+
+            if (LifeManager.Instance != null)
+            {
+                LifeManager.Instance.AddLives(levelBaru);
+            }
+            break;
+
+        case UpgradeEffect.PaddleWide:
+
+            if (PaddleUpgradeController.Instance != null)
+            {
+                PaddleUpgradeController.Instance.ApplyWide(levelBaru);
+            }
+            break;
+
+        case UpgradeEffect.PaddleSpeed:
+
+            if (PaddleUpgradeController.Instance != null)
+            {
+                PaddleUpgradeController.Instance.ApplySpeed(levelBaru);
+            }
+            break;
+
+        case UpgradeEffect.BallDamage:
+
+            if (BallController.Instance != null)
+            {
+                BallController.Instance.ApplyDamageUpgrade(levelBaru);
+            }
+            break;
+
+        case UpgradeEffect.BallSpeed:
+
+            if (BallController.Instance != null)
+            {
+                BallController.Instance.ApplySpeedUpgrade(levelBaru);
+            }
+            break;
     }
 
-    // Mengambil 3 upgrade secara acak
+    }
+
     public List<UpgradeData> GetRandomUpgrade()
     {
         List<UpgradeData> tersedia =

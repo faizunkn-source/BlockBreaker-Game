@@ -1,5 +1,14 @@
-
 using UnityEngine;
+
+public enum UpgradeEffect
+{
+    None,
+    ExtraLife,
+    BallDamage,
+    BallSpeed,
+    PaddleWide,
+    PaddleSpeed
+}
 
 [CreateAssetMenu(
     fileName = "UpgradeData",
@@ -17,11 +26,7 @@ public class UpgradeData : ScriptableObject
 
     [Header("Pengaturan Level")]
     public int levelMaks = 10;
+
+    [Header("Efek Upgrade")]
+    public UpgradeEffect efekUpgrade;
 }
-    public enum UpgradeEffect
-    {
-        None,
-        ExtraLife,
-        BallDamage,
-        BallSpeed
-    }

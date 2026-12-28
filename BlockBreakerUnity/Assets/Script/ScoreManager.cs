@@ -39,11 +39,11 @@ public class ScoreManager : MonoBehaviour
         {
             highScore = totalScore;
 
-            PlayerPrefs.SetInt("HighScore", highScore);
+            PlayerPrefs.SetInt("HighScore",highScore);
             PlayerPrefs.Save();
         }
 
-        PlayerPrefs.SetInt("TotalScore", totalScore);
+        PlayerPrefs.SetInt("TotalScore",totalScore);
         PlayerPrefs.Save();
 
         UpdateScoreUI();
@@ -52,10 +52,10 @@ public class ScoreManager : MonoBehaviour
     public void UpdateScoreUI()
     {
         if (scoreText != null)
-            scoreText.text = "Score: " + totalScore;
+            scoreText.text = "SCORE:" + totalScore;
 
         if (highScoreText != null)
-            highScoreText.text = "High Score: " + highScore;
+            highScoreText.text = "HIGH SCORE:" + highScore;
     }
 
     public void ResetScore()

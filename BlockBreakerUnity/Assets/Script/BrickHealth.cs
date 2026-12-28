@@ -9,6 +9,11 @@ public class BrickHealth : MonoBehaviour
     [Header("HP Saat Ini")]
     [SerializeField] private int currentHP;
 
+    [Header("Score")]
+    [SerializeField] private int scoreValue = 10;
+
+    private bool sudahHancur = false;
+
     private void Start()
     {
         if (difficultyConfig == null)
@@ -32,7 +37,6 @@ public class BrickHealth : MonoBehaviour
             );
         }
 
-        // Mengambil hasil perhitungan dari DifficultyConfig
         currentHP = difficultyConfig.HitungHP(wave);
 
         Debug.Log(
@@ -44,14 +48,15 @@ public class BrickHealth : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        if (damage <= 0)
+        if (damage <= 0 || sudahHancur)
             return;
 
         currentHP -= damage;
 
         Debug.Log(
             "Brick: " + gameObject.name +
-            " | HP tersisa: " + currentHP
+            " | Damage: " + damage +
+            " | HP tersisa: " + Mathf.Max(0, currentHP)
         );
 
         if (currentHP <= 0)
@@ -62,7 +67,22 @@ public class BrickHealth : MonoBehaviour
 
     private void HancurkanBrick()
     {
+        if (sudahHancur)
+            return;
+
+        sudahHancur = true;
+
         Debug.Log("Brick hancur: " + gameObject.name);
+
+        if (ScoreManager.Instance != null)
+        {
+            ScoreManager.Instance.AddScore(scoreValue);
+        }
+        else
+        {
+            Debug.LogError("ScoreManager.Instance tidak ditemukan!");
+        }
+
         Destroy(gameObject);
     }
 

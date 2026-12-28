@@ -62,7 +62,7 @@ public class LifeManager : MonoBehaviour
     {
         if (livesText != null)
         {
-            livesText.text = "Lives: " + currentLives;
+            livesText.text = "Lives:" + currentLives;
         }
     }
 

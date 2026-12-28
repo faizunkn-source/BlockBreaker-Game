@@ -12,11 +12,23 @@ public class UpgradeUI : MonoBehaviour
     [Header("Kartu Upgrade")]
     public UpgradeCard[] kartuUpgrade;
 
+    private BallController ballController;
+
     private void Awake()
     {
         Instance = this;
 
         panelUpgrade.SetActive(false);
+    }
+
+    private void Start()
+    {
+        ballController = FindFirstObjectByType<BallController>();
+
+        if (ballController == null)
+        {
+            Debug.LogError("BallController tidak ditemukan!");
+        }
     }
 
     // Menampilkan panel upgrade
@@ -28,6 +40,7 @@ public class UpgradeUI : MonoBehaviour
         if (pilihan.Count == 0)
         {
             Debug.Log("Semua upgrade sudah mencapai level maksimal!");
+
             Time.timeScale = 1f;
             return;
         }
@@ -57,20 +70,37 @@ public class UpgradeUI : MonoBehaviour
             }
         }
 
+        // Pause game saat panel upgrade muncul
         Time.timeScale = 0f;
     }
 
     // Ketika pemain memilih upgrade
     private void PilihUpgrade(UpgradeData data)
     {
+        // Terapkan upgrade
         UpgradeManager.Instance.UpgradeLevel(data);
-
-        panelUpgrade.SetActive(false);
-
-        Time.timeScale = 1f;
 
         Debug.Log("Upgrade dipilih: " + data.namaUpgrade);
 
+        // Tutup panel upgrade
+        panelUpgrade.SetActive(false);
+
+        // Lanjutkan waktu game
+        Time.timeScale = 1f;
+
+        // Reset bola ke atas paddle
+        if (ballController != null)
+        {
+            ballController.ResetBall();
+
+            Debug.Log("Bola kembali ke paddle!");
+        }
+        else
+        {
+            Debug.LogError("BallController tidak ditemukan!");
+        }
+
+        // Lanjutkan wave
         LayoutSpawner spawner =
             FindFirstObjectByType<LayoutSpawner>();
 

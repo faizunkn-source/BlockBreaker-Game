@@ -44,16 +44,27 @@ public class PaddleController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        float speedMultiplier = 1f;
+
+        if (PaddleUpgradeController.Instance != null)
+        {
+            speedMultiplier =
+                PaddleUpgradeController.Instance.SpeedMultiplier;
+        }
+
         float halfWidth = paddleCollider.bounds.extents.x;
 
         float minX = batasKiri + halfWidth;
         float maxX = batasKanan - halfWidth;
 
         float targetX = rb.position.x +
-                        movement * moveSpeed * Time.fixedDeltaTime;
+            movement * moveSpeed * speedMultiplier *
+            Time.fixedDeltaTime;
 
         targetX = Mathf.Clamp(targetX, minX, maxX);
 
-        rb.MovePosition(new Vector2(targetX, rb.position.y));
+        rb.MovePosition(
+            new Vector2(targetX, rb.position.y)
+        );
     }
 }

@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 
 public class BallController : MonoBehaviour
 {
+    public static BallController Instance;
+
     [Header("Pengaturan")]
     public Transform paddle;
     public float ballSpeed = 8f;
@@ -14,9 +16,20 @@ public class BallController : MonoBehaviour
     private Rigidbody2D rb;
     private bool isLaunched = false;
 
+    private float baseBallSpeed = 8f;
+
+    void Awake()
+    {
+        Instance = this;
+    }
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+
+        ballSpeed = baseBallSpeed;
+        damage = 1;
+
         ResetBall();
     }
 
@@ -24,7 +37,11 @@ public class BallController : MonoBehaviour
     {
         if (!isLaunched)
         {
-            transform.position = paddle.position + new Vector3(0, 0.4f, 0);
+            if (paddle != null)
+            {
+                transform.position = paddle.position +
+                    new Vector3(0, 0.4f, 0);
+            }
 
             if (Keyboard.current != null &&
                 Keyboard.current.spaceKey.wasPressedThisFrame)
@@ -36,9 +53,14 @@ public class BallController : MonoBehaviour
 
     void LaunchBall()
     {
+        if (isLaunched || rb == null) return;
+
         isLaunched = true;
 
-        float angle = Random.Range(-maxLaunchAngle, maxLaunchAngle);
+        float angle = Random.Range(
+            -maxLaunchAngle,
+            maxLaunchAngle
+        );
 
         Vector2 direction = new Vector2(
             Mathf.Sin(angle * Mathf.Deg2Rad),
@@ -50,23 +72,29 @@ public class BallController : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (isLaunched && rb.linearVelocity.sqrMagnitude > 0.01f)
+        if (isLaunched &&
+            rb.linearVelocity.sqrMagnitude > 0.01f)
         {
-            rb.linearVelocity = rb.linearVelocity.normalized * ballSpeed;
+            rb.linearVelocity =
+                rb.linearVelocity.normalized * ballSpeed;
         }
     }
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        if (!isLaunched) return;
+        if (!isLaunched || rb == null) return;
 
         if (collision.gameObject.CompareTag("Paddle"))
         {
             float hitPosition =
                 (transform.position.x - paddle.position.x) /
-                (paddle.GetComponent<Collider2D>().bounds.extents.x);
+                paddle.GetComponent<Collider2D>().bounds.extents.x;
 
-            hitPosition = Mathf.Clamp(hitPosition, -1f, 1f);
+            hitPosition = Mathf.Clamp(
+                hitPosition,
+                -1f,
+                1f
+            );
 
             float angle = hitPosition * maxBounceAngle;
 
@@ -86,22 +114,94 @@ public class BallController : MonoBehaviour
                 velocity.y = Mathf.Sign(velocity.y) * 0.35f;
                 velocity.x = Mathf.Sign(velocity.x) * 0.94f;
 
-                rb.linearVelocity = velocity.normalized * ballSpeed;
+                rb.linearVelocity =
+                    velocity.normalized * ballSpeed;
             }
         }
     }
 
-    public void ResetBall()
-    {
-        isLaunched = false;
-        rb.linearVelocity = Vector2.zero;
-        rb.angularVelocity = 0f;
+    // =========================
+    // BALL DAMAGE UPGRADE
+    // =========================
 
-        transform.position = paddle.position + new Vector3(0, 0.4f, 0);
+    public void ApplyDamageUpgrade(int level)
+    {
+        if (level <= 2)
+        {
+            damage = 1;
+        }
+        else if (level <= 5)
+        {
+            damage = 2;
+        }
+        else if (level <= 8)
+        {
+            damage = 3;
+        }
+        else
+        {
+            damage = 4;
+        }
+
+        Debug.Log(
+            "Ball Damage Level: " + level +
+            " | Damage: " + damage
+        );
     }
 
     public int GetDamage()
     {
         return damage;
+    }
+
+    // =========================
+    // BALL SPEED UPGRADE
+    // =========================
+
+    public void ApplySpeedUpgrade(int level)
+    {
+        // Tambah kecepatan 10% setiap level
+        ballSpeed = baseBallSpeed *
+            (1f + (level * 0.1f));
+
+        Debug.Log(
+            "Ball Speed Level: " + level +
+            " | Speed: " + ballSpeed
+        );
+
+        if (rb != null && isLaunched)
+        {
+            rb.linearVelocity =
+                rb.linearVelocity.normalized * ballSpeed;
+        }
+    }
+
+    // =========================
+    // RESET BALL
+    // =========================
+
+    public void ResetBall()
+    {
+        isLaunched = false;
+
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0f;
+        }
+
+        if (paddle != null)
+        {
+            transform.position = paddle.position +
+                new Vector3(0, 0.4f, 0);
+        }
+    }
+
+    void OnDestroy()
+    {
+        if (Instance == this)
+        {
+            Instance = null;
+        }
     }
 }

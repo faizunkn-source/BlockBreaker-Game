@@ -16,3 +16,4 @@ MonoBehaviour:
   ikon: {fileID: -8307131063932499742, guid: 20eddaf73461c9c4ea43fb7a1400f635, type: 3}
   deskripsi: Meningkatkan damage bola
   levelMaks: 10
+  efekUpgrade: 2
