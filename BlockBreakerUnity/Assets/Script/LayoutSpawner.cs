@@ -37,6 +37,9 @@ public class LayoutSpawner : MonoBehaviour
 
             Debug.Log("Semua brick hancur! Wave selesai.");
 
+            if (AudioManager.Instance != null)
+                 AudioManager.Instance.PlayWaveComplete();
+
             if (WaveManager.Instance != null)
             {
                 WaveManager.Instance.CompleteWave();

@@ -53,6 +53,19 @@ public class BrickHealth : MonoBehaviour
 
         currentHP -= damage;
 
+        if (currentHP <= 0)
+        {
+            if (AudioManager.Instance != null)
+                AudioManager.Instance.PlayBrickBreak();
+
+            HancurkanBrick();
+        }
+        else
+        {
+            if (AudioManager.Instance != null)
+                AudioManager.Instance.PlayBrickHit();
+        }
+
         Debug.Log(
             "Brick: " + gameObject.name +
             " | Damage: " + damage +

@@ -13,9 +13,18 @@ public class BallController : MonoBehaviour
     public float maxBounceAngle = 60f;
     public int damage = 1;
 
-    private Rigidbody2D rb;
-    private bool isLaunched = false;
+    [Header("Batas Tembok")]
+    [SerializeField] private Collider2D leftWall;
+    [SerializeField] private Collider2D rightWall;
 
+    [Header("Pengaturan Pantulan")]
+    [SerializeField] private float minVerticalSpeed = 0.35f;
+
+    private Rigidbody2D rb;
+    private Collider2D ballCollider;
+    private Collider2D paddleCollider;
+
+    private bool isLaunched = false;
     private float baseBallSpeed = 8f;
 
     void Awake()
@@ -26,6 +35,14 @@ public class BallController : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        ballCollider = GetComponent<Collider2D>();
+
+        if (paddle != null)
+            paddleCollider = paddle.GetComponent<Collider2D>();
+
+        // Mengurangi kemungkinan bola menembus collider
+        rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
+        rb.interpolation = RigidbodyInterpolation2D.Interpolate;
 
         ballSpeed = baseBallSpeed;
         damage = 1;
@@ -72,47 +89,115 @@ public class BallController : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (isLaunched &&
-            rb.linearVelocity.sqrMagnitude > 0.01f)
+        if (!isLaunched || rb == null) return;
+
+        if (rb.linearVelocity.sqrMagnitude > 0.01f)
         {
             rb.linearVelocity =
                 rb.linearVelocity.normalized * ballSpeed;
         }
+
+        // Pastikan bola tetap berada di dalam tembok
+        CheckWallBounds();
+    }
+
+    void CheckWallBounds()
+    {
+        if (ballCollider == null) return;
+
+        float radius = ballCollider.bounds.extents.x;
+        Vector2 position = rb.position;
+        Vector2 velocity = rb.linearVelocity;
+
+        if (leftWall != null)
+        {
+            float batasKiri =
+                leftWall.bounds.max.x + radius;
+
+            if (position.x < batasKiri)
+            {
+                position.x = batasKiri;
+
+                if (velocity.x < 0)
+                    velocity.x = Mathf.Abs(velocity.x);
+            }
+        }
+
+        if (rightWall != null)
+        {
+            float batasKanan =
+                rightWall.bounds.min.x - radius;
+
+            if (position.x > batasKanan)
+            {
+                position.x = batasKanan;
+
+                if (velocity.x > 0)
+                    velocity.x = -Mathf.Abs(velocity.x);
+            }
+        }
+
+        rb.position = position;
+        rb.linearVelocity = velocity;
     }
 
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (!isLaunched || rb == null) return;
 
+        if (AudioManager.Instance != null)
+        AudioManager.Instance.PlayBallBounce();
+
         if (collision.gameObject.CompareTag("Paddle"))
         {
-            float hitPosition =
-                (transform.position.x - paddle.position.x) /
-                paddle.GetComponent<Collider2D>().bounds.extents.x;
+            ContactPoint2D contact = collision.GetContact(0);
 
-            hitPosition = Mathf.Clamp(
-                hitPosition,
-                -1f,
-                1f
-            );
+            // Jika mengenai sisi paddle, gunakan pantulan normal
+            if (contact.normal.y < 0.5f)
+            {
+                Vector2 reflected = Vector2.Reflect(
+                    rb.linearVelocity.normalized,
+                    contact.normal
+                );
 
-            float angle = hitPosition * maxBounceAngle;
+                reflected.y = Mathf.Abs(reflected.y);
 
-            Vector2 direction = new Vector2(
-                Mathf.Sin(angle * Mathf.Deg2Rad),
-                Mathf.Cos(angle * Mathf.Deg2Rad)
-            );
+                rb.linearVelocity =
+                    reflected.normalized * ballSpeed;
+            }
+            else
+            {
+                // Jika mengenai bagian atas paddle
+                if (paddleCollider == null) return;
 
-            rb.linearVelocity = direction * ballSpeed;
+                float hitPosition =
+                    (transform.position.x - paddle.position.x) /
+                    paddleCollider.bounds.extents.x;
+
+                hitPosition = Mathf.Clamp(hitPosition, -1f, 1f);
+
+                float angle = hitPosition * maxBounceAngle;
+
+                Vector2 direction = new Vector2(
+                    Mathf.Sin(angle * Mathf.Deg2Rad),
+                    Mathf.Cos(angle * Mathf.Deg2Rad)
+                );
+
+                rb.linearVelocity = direction * ballSpeed;
+            }
         }
         else
         {
+            // Hindari bola bergerak terlalu mendatar
             Vector2 velocity = rb.linearVelocity.normalized;
 
-            if (Mathf.Abs(velocity.y) < 0.35f)
+            if (Mathf.Abs(velocity.y) < minVerticalSpeed)
             {
-                velocity.y = Mathf.Sign(velocity.y) * 0.35f;
-                velocity.x = Mathf.Sign(velocity.x) * 0.94f;
+                velocity.y = Mathf.Sign(velocity.y) *
+                    minVerticalSpeed;
+
+                if (Mathf.Abs(velocity.x) < 0.01f)
+                    velocity.x = 0.5f;
 
                 rb.linearVelocity =
                     velocity.normalized * ballSpeed;
@@ -120,33 +205,20 @@ public class BallController : MonoBehaviour
         }
     }
 
-    // =========================
     // BALL DAMAGE UPGRADE
-    // =========================
-
     public void ApplyDamageUpgrade(int level)
     {
         if (level <= 2)
-        {
             damage = 1;
-        }
         else if (level <= 5)
-        {
             damage = 2;
-        }
         else if (level <= 8)
-        {
             damage = 3;
-        }
         else
-        {
             damage = 4;
-        }
 
-        Debug.Log(
-            "Ball Damage Level: " + level +
-            " | Damage: " + damage
-        );
+        Debug.Log("Ball Damage Level: " + level +
+                  " | Damage: " + damage);
     }
 
     public int GetDamage()
@@ -154,20 +226,14 @@ public class BallController : MonoBehaviour
         return damage;
     }
 
-    // =========================
     // BALL SPEED UPGRADE
-    // =========================
-
     public void ApplySpeedUpgrade(int level)
     {
-        // Tambah kecepatan 10% setiap level
         ballSpeed = baseBallSpeed *
             (1f + (level * 0.1f));
 
-        Debug.Log(
-            "Ball Speed Level: " + level +
-            " | Speed: " + ballSpeed
-        );
+        Debug.Log("Ball Speed Level: " + level +
+                  " | Speed: " + ballSpeed);
 
         if (rb != null && isLaunched)
         {
@@ -176,10 +242,7 @@ public class BallController : MonoBehaviour
         }
     }
 
-    // =========================
     // RESET BALL
-    // =========================
-
     public void ResetBall()
     {
         isLaunched = false;
@@ -200,8 +263,6 @@ public class BallController : MonoBehaviour
     void OnDestroy()
     {
         if (Instance == this)
-        {
             Instance = null;
-        }
     }
 }

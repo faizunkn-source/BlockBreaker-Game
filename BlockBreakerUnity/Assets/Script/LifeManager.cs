@@ -12,7 +12,11 @@ public class LifeManager : MonoBehaviour
 
     [Header("UI")]
     [SerializeField] private TMP_Text livesText;
-    [SerializeField] private GameObject gameOverPanel;
+
+    [Header("Game Over")]
+    [SerializeField] private GameOverManager gameOverManager;
+
+    private bool sudahGameOver = false;
 
     public int CurrentLives => currentLives;
 
@@ -24,15 +28,20 @@ public class LifeManager : MonoBehaviour
     private void Start()
     {
         currentLives = maxLives;
+        sudahGameOver = false;
 
-        if (gameOverPanel != null)
-            gameOverPanel.SetActive(false);
+        Time.timeScale = 1f;
 
         UpdateLivesUI();
     }
 
     public void LoseLife()
     {
+        if (sudahGameOver) return;
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlayBallFall();
+
         currentLives = Mathf.Max(0, currentLives - 1);
 
         Debug.Log("Nyawa tersisa: " + currentLives);
@@ -48,7 +57,7 @@ public class LifeManager : MonoBehaviour
     // Menambahkan nyawa dari upgrade
     public void AddLives(int amount)
     {
-        if (amount <= 0) return;
+        if (amount <= 0 || sudahGameOver) return;
 
         currentLives += amount;
 
@@ -62,9 +71,7 @@ public class LifeManager : MonoBehaviour
     public void ResetLives()
     {
         currentLives = maxLives;
-
-        if (gameOverPanel != null)
-            gameOverPanel.SetActive(false);
+        sudahGameOver = false;
 
         UpdateLivesUI();
 
@@ -75,17 +82,25 @@ public class LifeManager : MonoBehaviour
     {
         if (livesText != null)
         {
-            livesText.text = "Lives:" + currentLives;
+            livesText.text = "Lives: " + currentLives;
         }
     }
 
     private void GameOver()
     {
+        if (sudahGameOver) return;
+
+        sudahGameOver = true;
+
         Debug.Log("GAME OVER!");
 
-        if (gameOverPanel != null)
-            gameOverPanel.SetActive(true);
-
-        Time.timeScale = 0f;
+        if (gameOverManager != null)
+        {
+            gameOverManager.ShowGameOver();
+        }
+        else
+        {
+            Debug.LogError("GameOverManager belum dihubungkan!");
+        }
     }
 }

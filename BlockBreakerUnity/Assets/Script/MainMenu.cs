@@ -6,13 +6,22 @@ public class MainMenu : MonoBehaviour
 {
     public void PlayGame()
     {
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayButtonPlay();
+        }
+
         SceneManager.LoadScene("SampleScene");
     }
+
     public void QuitGame()
     {
-        Application.Quit();
-        Debug.Log("Game Ditutup");
-    }
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayButtonClick();
+        }
 
-    
+        Debug.Log("Game Ditutup");
+        Application.Quit();
+    }
 }

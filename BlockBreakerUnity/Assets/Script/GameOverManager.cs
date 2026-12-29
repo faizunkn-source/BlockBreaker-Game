@@ -24,6 +24,9 @@ public class GameOverManager : MonoBehaviour
     {
         gameOverPanel.SetActive(true);
 
+        if (AudioManager.Instance != null)
+        AudioManager.Instance.PlayGameOver();
+
         currentScoreText.text =
             "Score: " + ScoreManager.Instance.totalScore;
 
