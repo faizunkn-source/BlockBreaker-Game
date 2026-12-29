@@ -58,6 +58,19 @@ public class LifeManager : MonoBehaviour
         UpdateLivesUI();
     }
 
+    // Reset nyawa
+    public void ResetLives()
+    {
+        currentLives = maxLives;
+
+        if (gameOverPanel != null)
+            gameOverPanel.SetActive(false);
+
+        UpdateLivesUI();
+
+        Debug.Log("Nyawa berhasil direset: " + currentLives);
+    }
+
     private void UpdateLivesUI()
     {
         if (livesText != null)

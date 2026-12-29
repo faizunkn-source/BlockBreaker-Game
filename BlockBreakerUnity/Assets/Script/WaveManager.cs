@@ -50,10 +50,24 @@ public class WaveManager : MonoBehaviour
             waveText.text = "Wave:" + currentWave;
         }
     }
+
     public void CompleteWave()
     {
         Debug.Log("Wave selesai! Memilih upgrade...");
 
-        UpgradeUI.Instance.ShowUpgradePanel();
+        if (UpgradeUI.Instance != null)
+        {
+            UpgradeUI.Instance.ShowUpgradePanel();
+        }
+    }
+
+    // Reset wave ketika Restart atau Main Menu
+    public void ResetWave()
+    {
+        currentWave = 0;
+
+        UpdateWaveUI();
+
+        Debug.Log("Wave berhasil direset.");
     }
 }

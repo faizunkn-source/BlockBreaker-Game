@@ -6,6 +6,10 @@ public class LayoutSpawner : MonoBehaviour
     [Header("Daftar Layout")]
     [SerializeField] private GameObject[] layouts;
 
+    [Header("Sorting Layer")]
+    [SerializeField] private string sortingLayerName = "Default";
+    [SerializeField] private int sortingOrder = 5;
+
     private GameObject lastSpawned;
     private int layoutIndex = 0;
 
@@ -33,7 +37,6 @@ public class LayoutSpawner : MonoBehaviour
 
             Debug.Log("Semua brick hancur! Wave selesai.");
 
-            // Tampilkan panel upgrade
             if (WaveManager.Instance != null)
             {
                 WaveManager.Instance.CompleteWave();
@@ -71,12 +74,33 @@ public class LayoutSpawner : MonoBehaviour
 
         GameObject prefab = layouts[layoutIndex];
 
+        if (prefab == null)
+        {
+            Debug.LogError("Prefab layout kosong!");
+            return;
+        }
+
         lastSpawned = Instantiate(
             prefab,
             transform.position,
             Quaternion.identity
         );
 
+        // Atur Order in Layer semua SpriteRenderer Brick
+        SpriteRenderer[] sprites =
+            lastSpawned.GetComponentsInChildren<SpriteRenderer>(true);
+
+        foreach (SpriteRenderer sprite in sprites)
+        {
+            sprite.sortingLayerName = sortingLayerName;
+            sprite.sortingOrder = sortingOrder;
+        }
+
+        Debug.Log(
+            "Jumlah SpriteRenderer Layout: " + sprites.Length
+        );
+
+        // Hitung posisi atas layout
         Collider2D[] colliders =
             lastSpawned.GetComponentsInChildren<Collider2D>();
 

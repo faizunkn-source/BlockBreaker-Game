@@ -52,4 +52,12 @@ public class GameOverManager : MonoBehaviour
             SceneManager.GetActiveScene().buildIndex
         );
     }
+
+    // Kembali ke Main Menu
+    public void BackToMainMenu()
+    {
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene("MainMenu");
+    }
 }
