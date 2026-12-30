@@ -40,9 +40,11 @@ public class BallController : MonoBehaviour
         if (paddle != null)
             paddleCollider = paddle.GetComponent<Collider2D>();
 
-        // Mengurangi kemungkinan bola menembus collider
-        rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
-        rb.interpolation = RigidbodyInterpolation2D.Interpolate;
+        rb.collisionDetectionMode =
+            CollisionDetectionMode2D.Continuous;
+
+        rb.interpolation =
+            RigidbodyInterpolation2D.Interpolate;
 
         ballSpeed = baseBallSpeed;
         damage = 1;
@@ -54,12 +56,21 @@ public class BallController : MonoBehaviour
     {
         if (!isLaunched)
         {
+            // Bola tetap menempel pada Paddle
             if (paddle != null)
             {
                 transform.position = paddle.position +
                     new Vector3(0, 0.4f, 0);
             }
 
+            // Tunggu Wave Announcement selesai
+            if (WaveAnnouncement.Instance == null)
+                return;
+
+            if (!WaveAnnouncement.Instance.SelesaiTampil)
+                return;
+
+            // Izinkan peluncuran setelah pengumuman selesai
             if (Keyboard.current != null &&
                 Keyboard.current.spaceKey.wasPressedThisFrame)
             {
@@ -71,6 +82,11 @@ public class BallController : MonoBehaviour
     void LaunchBall()
     {
         if (isLaunched || rb == null) return;
+
+        // Pastikan pengumuman sudah selesai
+        if (WaveAnnouncement.Instance == null ||
+            !WaveAnnouncement.Instance.SelesaiTampil)
+            return;
 
         isLaunched = true;
 
@@ -97,7 +113,6 @@ public class BallController : MonoBehaviour
                 rb.linearVelocity.normalized * ballSpeed;
         }
 
-        // Pastikan bola tetap berada di dalam tembok
         CheckWallBounds();
     }
 
@@ -146,13 +161,12 @@ public class BallController : MonoBehaviour
         if (!isLaunched || rb == null) return;
 
         if (AudioManager.Instance != null)
-        AudioManager.Instance.PlayBallBounce();
+            AudioManager.Instance.PlayBallBounce();
 
         if (collision.gameObject.CompareTag("Paddle"))
         {
             ContactPoint2D contact = collision.GetContact(0);
 
-            // Jika mengenai sisi paddle, gunakan pantulan normal
             if (contact.normal.y < 0.5f)
             {
                 Vector2 reflected = Vector2.Reflect(
@@ -167,7 +181,6 @@ public class BallController : MonoBehaviour
             }
             else
             {
-                // Jika mengenai bagian atas paddle
                 if (paddleCollider == null) return;
 
                 float hitPosition =
@@ -188,7 +201,6 @@ public class BallController : MonoBehaviour
         }
         else
         {
-            // Hindari bola bergerak terlalu mendatar
             Vector2 velocity = rb.linearVelocity.normalized;
 
             if (Mathf.Abs(velocity.y) < minVerticalSpeed)

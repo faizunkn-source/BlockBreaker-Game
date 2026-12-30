@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using System.Collections;
 
 public class BrickHealth : MonoBehaviour
 {
@@ -15,7 +16,34 @@ public class BrickHealth : MonoBehaviour
     [Header("Brick Destroy Particle")]
     [SerializeField] private ParticleSystem brickDestroyEffect;
 
+    [Header("Brick Flash Effect")]
+    [SerializeField] private float flashDuration = 0.08f;
+
+    [Header("Brick Shake Effect")]
+    [SerializeField] private float shakeDuration = 0.08f;
+    [SerializeField] private float shakeStrength = 0.04f;
+
+    private SpriteRenderer spriteRenderer;
+    private Color warnaAsli;
+
+    private Vector3 posisiAwal;
+
+    private Coroutine flashCoroutine;
+    private Coroutine shakeCoroutine;
+
     private bool sudahHancur = false;
+
+    private void Awake()
+    {
+        spriteRenderer = GetComponent<SpriteRenderer>();
+
+        if (spriteRenderer != null)
+        {
+            warnaAsli = spriteRenderer.color;
+        }
+
+        posisiAwal = transform.localPosition;
+    }
 
     private void Start()
     {
@@ -73,6 +101,18 @@ public class BrickHealth : MonoBehaviour
         {
             if (AudioManager.Instance != null)
                 AudioManager.Instance.PlayBrickHit();
+
+            // Brick Flash
+            if (flashCoroutine != null)
+                StopCoroutine(flashCoroutine);
+
+            flashCoroutine = StartCoroutine(FlashBrick());
+
+            // Brick Shake
+            if (shakeCoroutine != null)
+                StopCoroutine(shakeCoroutine);
+
+            shakeCoroutine = StartCoroutine(ShakeBrick());
         }
     }
 
@@ -85,28 +125,9 @@ public class BrickHealth : MonoBehaviour
 
         Debug.Log("Brick hancur: " + gameObject.name);
 
-        // Particle effect
-        if (brickDestroyEffect != null)
-        {
-            ParticleSystem effect = Instantiate(
-                brickDestroyEffect,
-                transform.position,
-                Quaternion.identity
-            );
+        SpawnDestroyParticle();
 
-            SpriteRenderer spriteRenderer =
-                GetComponent<SpriteRenderer>();
-
-            if (spriteRenderer != null)
-            {
-                var main = effect.main;
-                main.startColor = spriteRenderer.color;
-            }
-
-            effect.Play();
-        }
-
-        // Tambahkan score
+        // Tambahkan Score
         if (ScoreManager.Instance != null)
         {
             ScoreManager.Instance.AddScore(scoreValue);
@@ -117,6 +138,72 @@ public class BrickHealth : MonoBehaviour
         }
 
         Destroy(gameObject);
+    }
+
+    private void SpawnDestroyParticle()
+    {
+        if (brickDestroyEffect == null)
+        {
+            Debug.LogError("Particle prefab belum dipasang!");
+            return;
+        }
+
+        ParticleSystem effect = Instantiate(
+            brickDestroyEffect,
+            transform.position,
+            Quaternion.identity
+        );
+
+        if (spriteRenderer != null)
+        {
+            var main = effect.main;
+            main.startColor = spriteRenderer.color;
+        }
+
+        effect.Emit(12);
+    }
+
+    private IEnumerator FlashBrick()
+    {
+        if (spriteRenderer == null)
+            yield break;
+
+        spriteRenderer.color = Color.white;
+
+        yield return new WaitForSeconds(flashDuration);
+
+        spriteRenderer.color = warnaAsli;
+
+        flashCoroutine = null;
+    }
+
+    private IEnumerator ShakeBrick()
+    {
+        float waktu = 0f;
+
+        while (waktu < shakeDuration)
+        {
+            float x = Random.Range(
+                -shakeStrength,
+                shakeStrength
+            );
+
+            float y = Random.Range(
+                -shakeStrength,
+                shakeStrength
+            );
+
+            transform.localPosition = posisiAwal +
+                new Vector3(x, y, 0f);
+
+            waktu += Time.deltaTime;
+
+            yield return null;
+        }
+
+        transform.localPosition = posisiAwal;
+
+        shakeCoroutine = null;
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

@@ -96,7 +96,7 @@ public class LifeManager : MonoBehaviour
 
         if (gameOverManager != null)
         {
-            gameOverManager.ShowGameOver();
+            gameOverManager.GameOver();
         }
         else
         {

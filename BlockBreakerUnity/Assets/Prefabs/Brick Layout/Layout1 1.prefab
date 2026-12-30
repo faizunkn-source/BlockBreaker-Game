@@ -61,7 +61,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LayoutMover
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   delayGerak: 0.2
-  gameOverY: -4
+  gameOverY: -3.61
+  shakeDuration: 0.2
+  shakeStrength: 0.12
 --- !u!1001 &306772042166934744
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -14,37 +14,58 @@ public class GameOverManager : MonoBehaviour
     [SerializeField] private TMP_Text highestScoreText;
     [SerializeField] private TMP_Text highestWaveText;
 
+    private bool sudahGameOver = false;
+
+    public bool SudahGameOver => sudahGameOver;
+
     private void Start()
     {
-        gameOverPanel.SetActive(false);
         Time.timeScale = 1f;
-    }
 
-    public void ShowGameOver()
-    {
-        gameOverPanel.SetActive(true);
+        sudahGameOver = false;
 
-        if (AudioManager.Instance != null)
-        AudioManager.Instance.PlayGameOver();
-
-        currentScoreText.text =
-            "Score: " + ScoreManager.Instance.totalScore;
-
-        currentWaveText.text =
-            "Wave: " + WaveManager.Instance.CurrentWave;
-
-        highestScoreText.text =
-            "Highest Score: " + ScoreManager.Instance.highScore;
-
-        highestWaveText.text =
-            "Highest Wave: " + WaveManager.Instance.HighestWave;
-
-        Time.timeScale = 0f;
+        if (gameOverPanel != null)
+            gameOverPanel.SetActive(false);
     }
 
     public void GameOver()
     {
+        // Cegah Game Over dipanggil berulang kali
+        if (sudahGameOver)
+            return;
+
+        sudahGameOver = true;
+
         ShowGameOver();
+    }
+
+    private void ShowGameOver()
+    {
+        if (gameOverPanel != null)
+            gameOverPanel.SetActive(true);
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlayGameOver();
+
+        if (ScoreManager.Instance != null)
+        {
+            currentScoreText.text =
+                "Score: " + ScoreManager.Instance.totalScore;
+
+            highestScoreText.text =
+                "Highest Score: " + ScoreManager.Instance.highScore;
+        }
+
+        if (WaveManager.Instance != null)
+        {
+            currentWaveText.text =
+                "Wave: " + WaveManager.Instance.CurrentWave;
+
+            highestWaveText.text =
+                "Highest Wave: " + WaveManager.Instance.HighestWave;
+        }
+
+        Time.timeScale = 0f;
     }
 
     public void RestartGame()
@@ -56,7 +77,6 @@ public class GameOverManager : MonoBehaviour
         );
     }
 
-    // Kembali ke Main Menu
     public void BackToMainMenu()
     {
         Time.timeScale = 1f;

@@ -40,6 +40,12 @@ public class WaveManager : MonoBehaviour
 
         UpdateWaveUI();
 
+        // Tampilkan pengumuman wave baru
+        if (WaveAnnouncement.Instance != null)
+        {
+            WaveAnnouncement.Instance.TampilkanWave(currentWave);
+        }
+
         Debug.Log("Wave: " + currentWave);
     }
 
@@ -47,7 +53,7 @@ public class WaveManager : MonoBehaviour
     {
         if (waveText != null)
         {
-            waveText.text = "Wave:" + currentWave;
+            waveText.text = "Wave: " + currentWave;
         }
     }
 

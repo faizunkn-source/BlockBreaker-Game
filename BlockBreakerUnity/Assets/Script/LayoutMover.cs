@@ -7,23 +7,41 @@ public class LayoutMover : MonoBehaviour
     [SerializeField] private DifficultyConfig difficultyConfig;
 
     [Header("Pengaturan Gerakan")]
-    [SerializeField] private float delayGerak = 0.2f;
+    [SerializeField] private float delayGerak = 0f;
 
     [Header("Batas Game Over")]
     [SerializeField] private float gameOverY = -4f;
 
+    [Header("Screen Shake")]
+    [SerializeField] private float shakeDuration = 0.2f;
+    [SerializeField] private float shakeStrength = 0.12f;
+
     private float moveSpeed;
     private float waktuSpawn;
+
     private bool sudahGameOver = false;
+    private bool gerakanSudahDimulai = false;
 
     private Collider2D[] brickColliders;
+    private SpriteRenderer[] brickRenderers;
+
+    // Posisi batas Game Over
+    public float GameOverY => gameOverY;
+
+    private void Awake()
+    {
+        brickColliders =
+            GetComponentsInChildren<Collider2D>(true);
+
+        brickRenderers =
+            GetComponentsInChildren<SpriteRenderer>(true);
+
+        SetBrickVisible(false);
+    }
 
     private void Start()
     {
         waktuSpawn = Time.time;
-
-        brickColliders =
-            GetComponentsInChildren<Collider2D>();
 
         if (difficultyConfig == null)
         {
@@ -46,18 +64,13 @@ public class LayoutMover : MonoBehaviour
             );
         }
 
-        // Hitung kecepatan berdasarkan Wave
         moveSpeed = difficultyConfig.HitungSpeed(wave);
 
-        // Tampilkan informasi kecepatan di Console
         Debug.Log(
             "===== DIFFICULTY INFO =====\n" +
             "Layout: " + gameObject.name + "\n" +
             "Wave: " + wave + "\n" +
-            "Speed Turun: " + moveSpeed.ToString("F3") + "\n" +
-            "Kenaikan Speed: " +
-            ((wave - 1) * difficultyConfig.kenaikanSpeedPerWave * 100)
-                .ToString("F1") + "%\n" +
+            "Speed: " + moveSpeed.ToString("F3") + "\n" +
             "==========================="
         );
     }
@@ -67,17 +80,67 @@ public class LayoutMover : MonoBehaviour
         if (sudahGameOver)
             return;
 
+        // Cek apakah Game Over sudah dipicu sistem lain
+        GameOverManager manager =
+            FindFirstObjectByType<GameOverManager>();
+
+        if (manager != null && manager.SudahGameOver)
+        {
+            sudahGameOver = true;
+            return;
+        }
+
+        // Tunggu pengumuman selesai
+        if (!gerakanSudahDimulai)
+        {
+            if (WaveAnnouncement.Instance == null)
+                return;
+
+            if (!WaveAnnouncement.Instance.SelesaiTampil)
+                return;
+
+            SetBrickVisible(true);
+
+            gerakanSudahDimulai = true;
+
+            waktuSpawn = Time.time;
+        }
+
+        // Delay sebelum Brick bergerak
         if (Time.time < waktuSpawn + delayGerak)
             return;
 
+        // Gerakkan Layout ke bawah
         transform.position +=
             Vector3.down * moveSpeed * Time.deltaTime;
 
+        // Periksa posisi Brick paling bawah
+        float posisiPalingBawah = HitungPosisiPalingBawah();
+
+        if (posisiPalingBawah == float.MaxValue)
+            return;
+
+        // Game Over ketika Brick menyentuh garis
+        if (posisiPalingBawah <= gameOverY)
+        {
+            Debug.Log(
+                "BRICK MENYENTUH DEATH LINE! " +
+                "Posisi: " + posisiPalingBawah.ToString("F3") +
+                " | Batas: " + gameOverY.ToString("F3")
+            );
+
+            JalankanGameOver();
+        }
+    }
+
+    // Menghitung posisi Brick paling bawah
+    private float HitungPosisiPalingBawah()
+    {
         float posisiPalingBawah = float.MaxValue;
 
         foreach (Collider2D col in brickColliders)
         {
-            if (col != null)
+            if (col != null && col.enabled)
             {
                 posisiPalingBawah = Mathf.Min(
                     posisiPalingBawah,
@@ -86,16 +149,59 @@ public class LayoutMover : MonoBehaviour
             }
         }
 
-        if (posisiPalingBawah <= gameOverY)
+        return posisiPalingBawah;
+    }
+
+    // Menghitung jarak Brick ke garis peringatan
+    public float JarakKeBatas(float garisY)
+    {
+        float posisiPalingBawah = HitungPosisiPalingBawah();
+
+        if (posisiPalingBawah == float.MaxValue)
+            return float.MaxValue;
+
+        return posisiPalingBawah - garisY;
+    }
+
+    // Menjalankan Game Over
+    private void JalankanGameOver()
+    {
+        if (sudahGameOver)
+            return;
+
+        sudahGameOver = true;
+
+        if (ScreenShake.Instance != null)
         {
-            sudahGameOver = true;
+            ScreenShake.Instance.Shake(
+                shakeDuration,
+                shakeStrength
+            );
+        }
 
-            GameOverManager manager =
-                FindFirstObjectByType<GameOverManager>();
+        GameOverManager manager =
+            FindFirstObjectByType<GameOverManager>();
 
-            if (manager != null)
+        if (manager != null)
+        {
+            manager.GameOver();
+        }
+        else
+        {
+            Debug.LogError(
+                "GameOverManager tidak ditemukan!"
+            );
+        }
+    }
+
+    // Menampilkan atau menyembunyikan Brick
+    private void SetBrickVisible(bool visible)
+    {
+        foreach (SpriteRenderer sr in brickRenderers)
+        {
+            if (sr != null)
             {
-                manager.GameOver();
+                sr.enabled = visible;
             }
         }
     }
