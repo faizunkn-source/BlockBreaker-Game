@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Upgrade_BallDamage
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   namaUpgrade: Ball Damage
-  ikon: {fileID: -8307131063932499742, guid: 20eddaf73461c9c4ea43fb7a1400f635, type: 3}
+  ikon: {fileID: -376319303827786823, guid: e6a171d0396167445a3d276aa6321eba, type: 3}
   deskripsi: Meningkatkan damage bola
   levelMaks: 10
   efekUpgrade: 2

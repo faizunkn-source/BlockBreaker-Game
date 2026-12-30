@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Upgrade_PaddleWide
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   namaUpgrade: Paddle Wide
-  ikon: {fileID: -8307131063932499742, guid: 20eddaf73461c9c4ea43fb7a1400f635, type: 3}
+  ikon: {fileID: 4843773077690383469, guid: e6a171d0396167445a3d276aa6321eba, type: 3}
   deskripsi: Meningkatkan lebar paddle
   levelMaks: 10
   efekUpgrade: 4

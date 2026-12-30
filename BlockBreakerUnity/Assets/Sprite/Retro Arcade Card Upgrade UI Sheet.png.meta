@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: bc3f91c565a2e07468df4445bbf53ec1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7444403179090575670
+    second: Retro Arcade Card Upgrade UI Sheet_0
+  - first:
+      213: -8877954839368967497
+    second: Retro Arcade Card Upgrade UI Sheet_1
+  - first:
+      213: -6301965671067598696
+    second: Retro Arcade Card Upgrade UI Sheet_2
+  - first:
+      213: 2480783740282637237
+    second: Retro Arcade Card Upgrade UI Sheet_3
+  - first:
+      213: 1358139038308335357
+    second: Retro Arcade Card Upgrade UI Sheet_4
+  - first:
+      213: 673645551576279427
+    second: Retro Arcade Card Upgrade UI Sheet_5
+  - first:
+      213: 3665303197764689321
+    second: Retro Arcade Card Upgrade UI Sheet_6
+  - first:
+      213: -1403215862938360287
+    second: Retro Arcade Card Upgrade UI Sheet_7
+  - first:
+      213: 2282736121695415193
+    second: Retro Arcade Card Upgrade UI Sheet_8
+  - first:
+      213: 7439564990351746017
+    second: Retro Arcade Card Upgrade UI Sheet_9
+  - first:
+      213: 5918674255104947562
+    second: Retro Arcade Card Upgrade UI Sheet_10
+  - first:
+      213: 3602766606952180741
+    second: Retro Arcade Card Upgrade UI Sheet_11
+  - first:
+      213: 7023138462747019269
+    second: Retro Arcade Card Upgrade UI Sheet_12
+  - first:
+      213: 5038118088194509916
+    second: Retro Arcade Card Upgrade UI Sheet_13
+  - first:
+      213: 8999276572909477444
+    second: Retro Arcade Card Upgrade UI Sheet_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1166
+        width: 730
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6318b7ecf35df4760800000000000000
+      internalID: 7444403179090575670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 555
+        width: 987
+        height: 586
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bad37b6c1b2bc480800000000000000
+      internalID: -8877954839368967497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 1006
+        height: 537
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8904f458c9bea88a0800000000000000
+      internalID: -6301965671067598696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 133
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb8c140ba38d6220800000000000000
+      internalID: 2480783740282637237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 119
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe75f5724419d210800000000000000
+      internalID: 1358139038308335357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 149
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389e93e5f05495900800000000000000
+      internalID: 673645551576279427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 91
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad1ed8b6d5cdd230800000000000000
+      internalID: 3665303197764689321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 67
+        width: 387
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126ad527b96c68ce0800000000000000
+      internalID: -1403215862938360287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 119
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bab918868edaf10800000000000000
+      internalID: 2282736121695415193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 103
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3295531f4ae3760800000000000000
+      internalID: 7439564990351746017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 142
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65b7c460ea532250800000000000000
+      internalID: 5918674255104947562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 111
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c260804299ff130800000000000000
+      internalID: 3602766606952180741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 81
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5084b60c833377160800000000000000
+      internalID: 7023138462747019269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 113
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ccd4745bdfae540800000000000000
+      internalID: 5038118088194509916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Arcade Card Upgrade UI Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 112
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e93c3ec5ad3ec70800000000000000
+      internalID: 8999276572909477444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6d7b3ead6db2a64a8bcdad8024a88e7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Retro Arcade Card Upgrade UI Sheet_0: 7444403179090575670
+      Retro Arcade Card Upgrade UI Sheet_1: -8877954839368967497
+      Retro Arcade Card Upgrade UI Sheet_10: 5918674255104947562
+      Retro Arcade Card Upgrade UI Sheet_11: 3602766606952180741
+      Retro Arcade Card Upgrade UI Sheet_12: 7023138462747019269
+      Retro Arcade Card Upgrade UI Sheet_13: 5038118088194509916
+      Retro Arcade Card Upgrade UI Sheet_14: 8999276572909477444
+      Retro Arcade Card Upgrade UI Sheet_2: -6301965671067598696
+      Retro Arcade Card Upgrade UI Sheet_3: 2480783740282637237
+      Retro Arcade Card Upgrade UI Sheet_4: 1358139038308335357
+      Retro Arcade Card Upgrade UI Sheet_5: 673645551576279427
+      Retro Arcade Card Upgrade UI Sheet_6: 3665303197764689321
+      Retro Arcade Card Upgrade UI Sheet_7: -1403215862938360287
+      Retro Arcade Card Upgrade UI Sheet_8: 2282736121695415193
+      Retro Arcade Card Upgrade UI Sheet_9: 7439564990351746017
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

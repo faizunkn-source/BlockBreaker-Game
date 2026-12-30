@@ -1,0 +1,342 @@
+fileFormatVersion: 2
+guid: e6a171d0396167445a3d276aa6321eba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -376319303827786823
+    second: Pixel-Art Upgrade Icon Set_0
+  - first:
+      213: 1191857512843250070
+    second: Pixel-Art Upgrade Icon Set_1
+  - first:
+      213: 6083374296854995488
+    second: Pixel-Art Upgrade Icon Set_2
+  - first:
+      213: 3972783917696785752
+    second: Pixel-Art Upgrade Icon Set_3
+  - first:
+      213: 8167948586150311986
+    second: Pixel-Art Upgrade Icon Set_4
+  - first:
+      213: 4843773077690383469
+    second: Pixel-Art Upgrade Icon Set_5
+  - first:
+      213: -8663014251778750162
+    second: Pixel-Art Upgrade Icon Set_6
+  - first:
+      213: -6007922553309416129
+    second: Pixel-Art Upgrade Icon Set_7
+  - first:
+      213: 5667966156867000577
+    second: Pixel-Art Upgrade Icon Set_8
+  - first:
+      213: -5092540505613754871
+    second: Pixel-Art Upgrade Icon Set_9
+  - first:
+      213: -2441536944290750947
+    second: Pixel-Art Upgrade Icon Set_10
+  - first:
+      213: -4799234606803350225
+    second: Pixel-Art Upgrade Icon Set_11
+  - first:
+      213: -6787609603644061858
+    second: Pixel-Art Upgrade Icon Set_12
+  - first:
+      213: 3678906304215682260
+    second: Pixel-Art Upgrade Icon Set_13
+  - first:
+      213: -2702425314158639456
+    second: Pixel-Art Upgrade Icon Set_14
+  - first:
+      213: 1049232344190266877
+    second: Pixel-Art Upgrade Icon Set_15
+  - first:
+      213: -9171241903063044683
+    second: Pixel-Art Upgrade Icon Set_16
+  - first:
+      213: 2610560433862067656
+    second: Pixel-Art Upgrade Icon Set_17
+  - first:
+      213: -6956572576653660833
+    second: Pixel-Art Upgrade Icon Set_18
+  - first:
+      213: 2390089864030227188
+    second: Pixel-Art Upgrade Icon Set_19
+  - first:
+      213: -5442212327341204380
+    second: Pixel-Art Upgrade Icon Set_20
+  - first:
+      213: -9178275877455567943
+    second: Pixel-Art Upgrade Icon Set_21
+  - first:
+      213: -315150625291611463
+    second: Pixel-Art Upgrade Icon Set_22
+  - first:
+      213: 5996123535635421
+    second: Pixel-Art Upgrade Icon Set_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art Upgrade Icon Set_0
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 549
+        width: 371
+        height: 387
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3f835469b07caf0800000000000000
+      internalID: -376319303827786823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Upgrade Icon Set_1
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 550
+        width: 373
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69907ebd7145a8010800000000000000
+      internalID: 1191857512843250070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Upgrade Icon Set_2
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 548
+        width: 373
+        height: 387
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022a8cf11bc7c6450800000000000000
+      internalID: 6083374296854995488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Upgrade Icon Set_3
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 109
+        width: 352
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d93b7ace9222730800000000000000
+      internalID: 3972783917696785752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Upgrade Icon Set_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 198
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238b425a6f16a5170800000000000000
+      internalID: 8167948586150311986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Upgrade Icon Set_5
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 109
+        width: 356
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cf55463f9883340800000000000000
+      internalID: 4843773077690383469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ecd9ba7dee92ed34e84d656d6e38e984
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel-Art Upgrade Icon Set_0: -376319303827786823
+      Pixel-Art Upgrade Icon Set_1: 1191857512843250070
+      Pixel-Art Upgrade Icon Set_2: 6083374296854995488
+      Pixel-Art Upgrade Icon Set_3: 3972783917696785752
+      Pixel-Art Upgrade Icon Set_4: 8167948586150311986
+      Pixel-Art Upgrade Icon Set_5: 4843773077690383469
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

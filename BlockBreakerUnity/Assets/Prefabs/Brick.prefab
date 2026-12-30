@@ -153,3 +153,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BrickHealth
   difficultyConfig: {fileID: 11400000, guid: ef209bfa05d84d44b936b750f4915b75, type: 2}
   currentHP: 0
+  scoreValue: 10
+  brickDestroyEffect: {fileID: 7178840634343861213, guid: 25034626acfc70140aec33a748a19d21, type: 3}

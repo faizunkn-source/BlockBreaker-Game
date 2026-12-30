@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: eed009fff9594384993311de39873fb2
+guid: 686b9cced205fba4db7314af436d4ea7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -628997596427824847
-    second: Neon Cyber Arena Frame_0
+      213: -6415836817760833890
+    second: Gemini_Generated_Image (9)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,23 +113,45 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Neon Cyber Arena Frame_0
+      name: Gemini_Generated_Image (9)_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 941
-        height: 1672
+        x: 47
+        y: 342
+        width: 482
+        height: 180
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1315854c40a5547f0800000000000000
-      internalID: -628997596427824847
+      spriteID: e9e2e74286e56f6a0800000000000000
+      internalID: -6415836817760833890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gemini_Generated_Image (9)_1
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 373
+        width: 330
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aef45db1472ed2a4c96d11bb234488c9
+      internalID: -284944344
       vertices: []
       indices: 
       edges: []
@@ -138,7 +160,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 67731ba4d47ca0945a0df510e0537094
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +168,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":1.0},"gridSpriteSize":{"x":576.0,"y":864.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Neon Cyber Arena Frame_0: -628997596427824847
+      Gemini_Generated_Image (9)_0: -6415836817760833890
+      Gemini_Generated_Image (9)_1: -284944344
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

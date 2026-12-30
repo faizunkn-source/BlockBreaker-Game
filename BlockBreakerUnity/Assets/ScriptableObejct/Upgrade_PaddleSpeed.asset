@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Upgrade_PaddleSpeed
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   namaUpgrade: Paddle Speed
-  ikon: {fileID: -8307131063932499742, guid: 20eddaf73461c9c4ea43fb7a1400f635, type: 3}
-  deskripsi: Meningkatkan kecepatan gerak Paddle.
+  ikon: {fileID: 3972783917696785752, guid: e6a171d0396167445a3d276aa6321eba, type: 3}
+  deskripsi: Meningkatkan kecepatan Paddle.
   levelMaks: 10
   efekUpgrade: 5

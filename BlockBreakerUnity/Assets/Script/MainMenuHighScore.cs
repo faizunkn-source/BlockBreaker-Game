@@ -16,6 +16,6 @@ public class MainMenuHighScore : MonoBehaviour
     {
         int highScore = PlayerPrefs.GetInt("HighScore", 0);
 
-        highScoreText.text = "HIGH SCORE:" + highScore;
+        highScoreText.text =" " + highScore;
     }
 }

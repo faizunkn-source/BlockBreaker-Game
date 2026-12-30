@@ -80,6 +80,9 @@ public class UpgradeUI : MonoBehaviour
         // Terapkan upgrade
         UpgradeManager.Instance.UpgradeLevel(data);
 
+        if (AudioManager.Instance != null)
+        AudioManager.Instance.PlayUpgradeSelect();
+
         Debug.Log("Upgrade dipilih: " + data.namaUpgrade);
 
         // Tutup panel upgrade

@@ -12,6 +12,9 @@ public class BrickHealth : MonoBehaviour
     [Header("Score")]
     [SerializeField] private int scoreValue = 10;
 
+    [Header("Brick Destroy Particle")]
+    [SerializeField] private ParticleSystem brickDestroyEffect;
+
     private bool sudahHancur = false;
 
     private void Start()
@@ -53,6 +56,12 @@ public class BrickHealth : MonoBehaviour
 
         currentHP -= damage;
 
+        Debug.Log(
+            "Brick: " + gameObject.name +
+            " | Damage: " + damage +
+            " | HP tersisa: " + Mathf.Max(0, currentHP)
+        );
+
         if (currentHP <= 0)
         {
             if (AudioManager.Instance != null)
@@ -65,17 +74,6 @@ public class BrickHealth : MonoBehaviour
             if (AudioManager.Instance != null)
                 AudioManager.Instance.PlayBrickHit();
         }
-
-        Debug.Log(
-            "Brick: " + gameObject.name +
-            " | Damage: " + damage +
-            " | HP tersisa: " + Mathf.Max(0, currentHP)
-        );
-
-        if (currentHP <= 0)
-        {
-            HancurkanBrick();
-        }
     }
 
     private void HancurkanBrick()
@@ -87,6 +85,28 @@ public class BrickHealth : MonoBehaviour
 
         Debug.Log("Brick hancur: " + gameObject.name);
 
+        // Particle effect
+        if (brickDestroyEffect != null)
+        {
+            ParticleSystem effect = Instantiate(
+                brickDestroyEffect,
+                transform.position,
+                Quaternion.identity
+            );
+
+            SpriteRenderer spriteRenderer =
+                GetComponent<SpriteRenderer>();
+
+            if (spriteRenderer != null)
+            {
+                var main = effect.main;
+                main.startColor = spriteRenderer.color;
+            }
+
+            effect.Play();
+        }
+
+        // Tambahkan score
         if (ScoreManager.Instance != null)
         {
             ScoreManager.Instance.AddScore(scoreValue);
